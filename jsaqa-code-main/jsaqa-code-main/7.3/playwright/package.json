@@ -1,0 +1,23 @@
+{
+  "name": "jsaqa_3_2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui"
+  },
+  "author": "",
+  "license": "ISC",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "prettier": "^3.9.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1"
+  }
+}
